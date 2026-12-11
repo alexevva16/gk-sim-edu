@@ -1,0 +1,20 @@
+{
+  "id": "crossmoda_1",
+  "titlu": "Schwannom vestibular – caz demonstrativ (anonimizat)",
+  "imagine": "case_ceT1.nii.gz",
+  "secventa": "T1 cu contrast (ceT1)",
+  "segmentare": "case_label.nii.gz",
+  "etichete": {
+    "1": "Tumoră (schwannom vestibular)",
+    "2": "Cohlee"
+  },
+  "sursa": "crossMoDA 2021, Zenodo record 4662239 (derivat din TCIA Vestibular-Schwannoma-SEG)",
+  "url": "https://zenodo.org/records/4662239",
+  "licenta": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "citare": [
+    "Shapey J. et al. (2021). Segmentation of Vestibular Schwannoma from MRI: An Open Annotated Dataset and Baseline Algorithm. Scientific Data 8:286. https://doi.org/10.1038/s41597-021-01064-w",
+    "Shapey J. et al. (2021). Vestibular-Schwannoma-SEG (v2). The Cancer Imaging Archive. https://doi.org/10.7937/TCIA.9YTJ-5Q73",
+    "Dorent R. et al. (2023). CrossMoDA 2021 challenge. Medical Image Analysis 83:102628. https://doi.org/10.1016/j.media.2022.102628"
+  ],
+  "descarcat": "2026-12-11"
+}
