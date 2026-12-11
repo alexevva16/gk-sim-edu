@@ -20,7 +20,6 @@ input[type='range'] { width: 100%; padding: 0; }
 .brand b { font-size: 15px; letter-spacing: 0.3px; }
 .brand small { display: block; color: var(--dim); font-size: 10.5px; }
 .case { color: var(--dim); flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.disclaimer { color: #1b1300; background: var(--amber); padding: 3px 10px; border-radius: 4px; font-size: 11.5px; font-weight: 600; }
 .toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; padding: 5px 10px; background: var(--bg2); border-bottom: 1px solid var(--line); }
 .toolbar .sep { width: 1px; height: 20px; background: var(--line); margin: 0 5px; }
 .toolbar .zoom { width: 44px; text-align: center; color: var(--dim); }

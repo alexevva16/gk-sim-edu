@@ -68,7 +68,6 @@ export default function App() {
       <header className="topbar">
         <div className="brand"><Logo /><div><b>GK-Sim Edu</b><small>simulator educațional de planificare radiochirurgicală</small></div></div>
         <div className="case">{st.caseInfo.titlu}{prim ? ` · ${prim.modality}` : ''}</div>
-        <div className="disclaimer">{DISCLAIMER}</div>
       </header>
       <div className="toolbar">
         {TOOLS.map((t) => <button key={t.id} title={t.title} className={st.tool === t.id ? 'active' : ''} onClick={() => st.set({ tool: t.id })}>{t.label}</button>)}
