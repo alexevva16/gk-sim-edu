@@ -1,0 +1,36 @@
+{
+  "name": "gk-sim-edu",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "download-case": "node scripts/download_case.mjs",
+    "fit": "vitest run --dir scripts"
+  },
+  "dependencies": {
+    "@niivue/niivue": "^0.69.0",
+    "dicom-parser": "^1.8.21",
+    "jspdf": "^4.2.1",
+    "nifti-reader-js": "^0.8.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "pdfjs-dist": "^6.5.438",
+    "playwright": "^1.66.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}

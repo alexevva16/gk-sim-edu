@@ -1,0 +1,17 @@
+import { open, clickView } from './lib.mjs';
+const t0 = Date.now();
+const { browser, page, logs } = await open();
+console.log('caz încărcat în', ((Date.now() - t0) / 1000).toFixed(1), 's');
+await page.waitForTimeout(1500);
+await page.screenshot({ path: 'shots/01_incarcat.png' });
+await page.getByRole('button', { name: /Shot-uri/ }).click();
+await page.getByRole('button', { name: /Plasează shot/ }).click();
+await clickView(page, 0, 0.5, 0.5);
+await page.waitForFunction(() => /calculată în/.test(document.querySelector('.side')?.textContent ?? ''), null, { timeout: 60000 });
+await page.waitForTimeout(1500);
+await page.screenshot({ path: 'shots/02_un_shot.png' });
+console.log(await page.locator('.side .hint').last().textContent());
+console.log((await page.locator('.grid-table tbody').innerText()).replace(/\s+/g, ' '));
+console.log('status:', await page.locator('.status').innerText());
+console.log(logs.slice(0, 15).join('\n'));
+await browser.close();
